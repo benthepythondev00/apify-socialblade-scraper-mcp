@@ -1,0 +1,570 @@
+[
+  {
+    "platform": "twitch",
+    "id": "37402112",
+    "username": "shroud",
+    "display_name": "shroud",
+    "profile_url": "https://socialblade.com/twitch/user/shroud",
+    "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c754eebf-745b-4e0a-814a-10bcaecaabbc-profile_image-300x300.png",
+    "banner_url": null,
+    "description": null,
+    "website_url": null,
+    "country": null,
+    "channel_type": null,
+    "created_at": "2012-11-03T00:00:00.000Z",
+    "grade": "C",
+    "audience_count": 11279971,
+    "followers": 11279971,
+    "subscribers": null,
+    "following": null,
+    "views": null,
+    "videos": null,
+    "media_count": null,
+    "likes": null,
+    "engagement_rate": null,
+    "average_likes": null,
+    "average_comments": null,
+    "verified": true,
+    "made_for_kids": false,
+    "sb_rank": 4331,
+    "audience_rank": 12,
+    "views_rank": null,
+    "country_rank": null,
+    "category_rank": null,
+    "identifiers": [],
+    "social_links": [],
+    "history": [
+      {
+        "date": "2026-12-07T00:00:00.000Z",
+        "followers": 11284898,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-08T00:00:00.000Z",
+        "followers": 11284894,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-09T00:00:00.000Z",
+        "followers": 11284624,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-10T00:00:00.000Z",
+        "followers": 11284246,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-11T00:00:00.000Z",
+        "followers": 11283809,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-12T00:00:00.000Z",
+        "followers": 11283515,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-13T00:00:00.000Z",
+        "followers": 11283172,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-14T00:00:00.000Z",
+        "followers": 11282611,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-15T00:00:00.000Z",
+        "followers": 11282390,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-16T00:00:00.000Z",
+        "followers": 11281901,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-17T00:00:00.000Z",
+        "followers": 11281513,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-18T00:00:00.000Z",
+        "followers": 11281317,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-19T00:00:00.000Z",
+        "followers": 11280891,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-20T00:00:00.000Z",
+        "followers": 11280449,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      },
+      {
+        "date": "2026-12-21T00:00:00.000Z",
+        "followers": 11279971,
+        "subscribers": null,
+        "following": null,
+        "views": null,
+        "likes": null,
+        "videos": null
+      }
+    ],
+    "history_days": 15,
+    "scraped_at": "2026-12-21T19:18:52.652972+00:00",
+    "audience_gain_7d": -2640,
+    "views_gain_7d": null,
+    "audience_gain_30d": null,
+    "views_gain_30d": null,
+    "audience_gain_90d": null,
+    "views_gain_90d": null,
+    "audience_spike_dates": [],
+    "views_spike_dates": [],
+    "spike_summary": "too few days with gains to check for sudden jumps",
+    "history_from": "2026-12-07"
+  },
+  {
+    "platform": "tiktok",
+    "id": "127905465618821121",
+    "username": "khaby.lame",
+    "display_name": "Khabane lame",
+    "profile_url": "https://socialblade.com/tiktok/user/khaby.lame",
+    "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/08987e23b94057953fd4f1738694bf5f~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=e36cc63f&x-expires=1798045200&x-signature=Qo%2Fr2%2F8vxX6jRIrlcxeklPMq0QI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "banner_url": null,
+    "description": null,
+    "website_url": null,
+    "country": null,
+    "channel_type": null,
+    "created_at": "1970-12-11T00:00:00.000Z",
+    "grade": "B+",
+    "audience_count": 162900000,
+    "followers": 162900000,
+    "subscribers": null,
+    "following": 82,
+    "views": null,
+    "videos": 0,
+    "media_count": null,
+    "likes": -1588516158,
+    "engagement_rate": null,
+    "average_likes": null,
+    "average_comments": null,
+    "verified": true,
+    "made_for_kids": false,
+    "sb_rank": 9196,
+    "audience_rank": 1,
+    "views_rank": null,
+    "country_rank": null,
+    "category_rank": null,
+    "identifiers": [],
+    "social_links": [],
+    "history": [
+      {
+        "date": "2026-12-07T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072118913000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-08T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072119276000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-09T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072119482000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-10T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072119640000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-11T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072119808000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-12T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072119978000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-13T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072120121000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-14T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072120280000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-15T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072120437000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-16T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072120556000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-17T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072120650000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-18T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072120715000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-19T00:00:00.000Z",
+        "followers": 163000000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072120783000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-20T00:00:00.000Z",
+        "followers": 162900000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072120912000,
+        "videos": 0
+      },
+      {
+        "date": "2026-12-21T00:00:00.000Z",
+        "followers": 162900000,
+        "subscribers": null,
+        "following": 82,
+        "views": null,
+        "likes": 18446744072120996000,
+        "videos": 0
+      }
+    ],
+    "history_days": 15,
+    "scraped_at": "2026-12-21T19:18:52.668329+00:00",
+    "audience_gain_7d": -100000,
+    "views_gain_7d": null,
+    "audience_gain_30d": null,
+    "views_gain_30d": null,
+    "audience_gain_90d": null,
+    "views_gain_90d": null,
+    "audience_spike_dates": [],
+    "views_spike_dates": [],
+    "spike_summary": "too few days with gains to check for sudden jumps",
+    "history_from": "2026-12-07"
+  },
+  {
+    "platform": "youtube",
+    "id": "UCBJycsmduvYEL83R_U4JriQ",
+    "username": "mkbhd",
+    "display_name": "Marques Brownlee",
+    "profile_url": "https://socialblade.com/youtube/handle/mkbhd",
+    "avatar_url": "https://yt3.ggpht.com/qu4TmIaYUlS41-dJ9gZ7DUR3nilvmB5_11i6OKSdvNnBNiyOusZP1bMN6ICnuxtjFBb6ioKgRQ=s88-c-k-c0x00ffffff-no-rj",
+    "banner_url": "https://yt3.googleusercontent.com/zi_48HwHU4s0Hnb6tZuvRzTfCPHrLEnrtIMDLzMauDEyDmURh9JZ4wrNd3lKr7m9uVnT4YjYKw=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+    "description": "MKBHD: Quality Tech Videos | YouTuber | Geek | Consumer Electronics | Tech Head | Internet Personality!\n\nbusiness@MKBHD.com\n\nNYC",
+    "website_url": null,
+    "country": "US",
+    "channel_type": "tech",
+    "created_at": "2008-03-21T00:00:00.000Z",
+    "grade": "B+",
+    "audience_count": 21500000,
+    "followers": null,
+    "subscribers": 21500000,
+    "following": null,
+    "views": 5972333498,
+    "videos": 1875,
+    "media_count": null,
+    "likes": null,
+    "engagement_rate": null,
+    "average_likes": null,
+    "average_comments": null,
+    "verified": false,
+    "made_for_kids": false,
+    "sb_rank": 14411,
+    "audience_rank": 322,
+    "views_rank": 3226,
+    "country_rank": 146,
+    "category_rank": 11,
+    "identifiers": [
+      {
+        "creatorId": "UCBJycsmduvYEL83R_U4JriQ",
+        "identifier": "mkbhd",
+        "type": "handle"
+      },
+      {
+        "creatorId": "UCBJycsmduvYEL83R_U4JriQ",
+        "identifier": "mkbhd",
+        "type": "cusername"
+      },
+      {
+        "creatorId": "UCBJycsmduvYEL83R_U4JriQ",
+        "identifier": "marquesbrownlee",
+        "type": "username"
+      }
+    ],
+    "social_links": [],
+    "history": [
+      {
+        "date": "2026-12-07T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5942861138,
+        "likes": null,
+        "videos": 1872
+      },
+      {
+        "date": "2026-12-08T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5946402785,
+        "likes": null,
+        "videos": 1872
+      },
+      {
+        "date": "2026-12-09T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5947786061,
+        "likes": null,
+        "videos": 1872
+      },
+      {
+        "date": "2026-12-10T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5949686698,
+        "likes": null,
+        "videos": 1873
+      },
+      {
+        "date": "2026-12-11T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5952891242,
+        "likes": null,
+        "videos": 1873
+      },
+      {
+        "date": "2026-12-12T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5954234015,
+        "likes": null,
+        "videos": 1873
+      },
+      {
+        "date": "2026-12-13T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5955559691,
+        "likes": null,
+        "videos": 1873
+      },
+      {
+        "date": "2026-12-14T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5956717322,
+        "likes": null,
+        "videos": 1873
+      },
+      {
+        "date": "2026-12-15T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5957849051,
+        "likes": null,
+        "videos": 1873
+      },
+      {
+        "date": "2026-12-16T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5958649320,
+        "likes": null,
+        "videos": 1873
+      },
+      {
+        "date": "2026-12-17T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5961179313,
+        "likes": null,
+        "videos": 1874
+      },
+      {
+        "date": "2026-12-18T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5962854766,
+        "likes": null,
+        "videos": 1874
+      },
+      {
+        "date": "2026-12-19T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5964614326,
+        "likes": null,
+        "videos": 1875
+      },
+      {
+        "date": "2026-12-20T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5968696629,
+        "likes": null,
+        "videos": 1874
+      },
+      {
+        "date": "2026-12-21T00:00:00.000Z",
+        "followers": null,
+        "subscribers": 21500000,
+        "following": null,
+        "views": 5972333498,
+        "likes": null,
+        "videos": 1875
+      }
+    ],
+    "history_days": 15,
+    "scraped_at": "2026-12-21T19:18:52.921899+00:00",
+    "audience_gain_7d": 0,
+    "views_gain_7d": 15616176,
+    "audience_gain_30d": null,
+    "views_gain_30d": null,
+    "audience_gain_90d": null,
+    "views_gain_90d": null,
+    "audience_spike_dates": [],
+    "views_spike_dates": [],
+    "spike_summary": "views: 0 days with gains over 3x the median",
+    "history_from": "2026-12-07"
+  }
+]

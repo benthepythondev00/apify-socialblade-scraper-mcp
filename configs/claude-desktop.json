@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "apify-socialblade-scraper": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/apify-socialblade-scraper-mcp/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

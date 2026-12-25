@@ -1,0 +1,6 @@
+[mcp_servers.apify_socialblade_scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/apify-socialblade-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.apify_socialblade_scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

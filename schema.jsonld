@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "SocialBlade Scraper - Creator Stats and History MCP Wrapper Kit for Apify",
+      "description": "MIT-licensed zero-dependency Node.js and Python MCP stdio server for SocialBlade Scraper - Creator Stats and History on Apify.",
+      "codeRepository": "https://github.com/benthepythondev00/apify-socialblade-scraper-mcp",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": [
+        "JavaScript",
+        "Python"
+      ],
+      "runtimePlatform": [
+        "Node.js >= 18",
+        "Python >= 3.10"
+      ],
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "author": {
+        "@type": "Person",
+        "name": "benthepythondev00",
+        "url": "https://github.com/benthepythondev00"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "SocialBlade Scraper - Creator Stats and History",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Cloud",
+        "url": "https://apify.com/benthepythondev/socialblade-scraper",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Apify Free Plan (Pay per Event)",
+            "price": "0.003",
+            "priceCurrency": "USD",
+            "description": "$0.003 per saved creator profile ($3.00 per 1,000 results) plus $0.00005 per actor start on Apify Free plan. Unresolved links are not charged."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Bronze Plan (Pay per Event)",
+            "price": "0.0027",
+            "priceCurrency": "USD",
+            "description": "$0.0027 per saved creator profile ($2.70 per 1,000 results) plus $0.000045 per actor start on Apify Bronze plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Silver Plan (Pay per Event)",
+            "price": "0.00255",
+            "priceCurrency": "USD",
+            "description": "$0.00255 per saved creator profile ($2.55 per 1,000 results) plus $0.0000425 per actor start on Apify Silver plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Gold Plan (Pay per Event)",
+            "price": "0.0024",
+            "priceCurrency": "USD",
+            "description": "$0.0024 per saved creator profile ($2.40 per 1,000 results) plus $0.00004 per actor start on Apify Gold plan."
+          }
+        ]
+      }
+    }
+  ]
+}

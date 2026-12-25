@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/socialblade-scraper",
+  "title": "SocialBlade Scraper - Creator Stats and History",
+  "description": "Fetch public SocialBlade creator stats, grades, global/country/category ranks, 15-day daily history, 7/30/90-day gains, and top creator leaderboards for YouTube, TikTok, Instagram, and Twitch via Apify.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-socialblade-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/socialblade-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/socialblade-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

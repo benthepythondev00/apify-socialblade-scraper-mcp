@@ -1,0 +1,37 @@
+{
+  "name": "apify-socialblade-scraper-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT-licensed Node.js and Python MCP stdio wrapper for SocialBlade Scraper - Creator Stats and History on Apify.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "apify-socialblade-scraper-mcp": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/test_wrapper.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "socialblade",
+    "socialblade-scraper",
+    "creator-analytics",
+    "youtube-stats",
+    "tiktok-stats",
+    "instagram-stats",
+    "twitch-stats",
+    "apify",
+    "claude",
+    "cursor"
+  ],
+  "author": "benthepythondev00",
+  "homepage": "https://apify.com/benthepythondev/socialblade-scraper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/apify-socialblade-scraper-mcp.git"
+  }
+}

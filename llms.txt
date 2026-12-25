@@ -1,0 +1,26 @@
+# SocialBlade Scraper - Creator Stats and History MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for SocialBlade Scraper - Creator Stats and History on Apify. Fetches public YouTube, TikTok, Instagram, and Twitch creator statistics, SocialBlade grades, global/country/category ranks, 15-day daily history, 7/30/90-day growth gains, spike dates, and top creator leaderboards.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-socialblade-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-socialblade-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-socialblade-scraper-mcp/blob/main/python/socialblade_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-socialblade-scraper-mcp/blob/main/examples/live-sample-creators.json): Verified live Apify dataset output from run HkxG60iRyc06Wphax (dataset SALKjiMaMnSKiOWhg, build 1.0.35, 3 creators across Twitch, TikTok, and YouTube).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-socialblade-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11 (version 1.0.0).
+- [Apify Actor Page](https://apify.com/benthepythondev/socialblade-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-socialblade-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `get_socialblade_creator_stats`: Fetch public SocialBlade creator stats, grade, ranks, views, 15-day daily history, and 7/30/90-day gains for YouTube, TikTok, Instagram, and Twitch.
+- `get_socialblade_top_creators`: Fetch SocialBlade public top creator rankings (up to 100 rows) for YouTube (with category and country filters), TikTok, Instagram, or Twitch.
+- `track_socialblade_creator_history`: Accumulate multi-month daily history across runs using `trackHistory: true` in your Apify `socialblade-history` key-value store.
+- `compare_socialblade_creators`: Compare multiple creators across platforms with min/median/max audience_count, platform breakdown, and grade distribution.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/socialblade-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/socialblade-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~socialblade-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25
